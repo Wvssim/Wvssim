@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="210" viewBox="0 0 430 210" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Most used languages: TypeScript 58.6%, Python 16.6%, Java 10.1%, Kotlin 9.2%, JavaScript 3.2%, Dart 2.3%">
+<style>:root{--bg:#17121F;--edge:#241B33;--text:#EDE9F7;--muted:#8B84A0;--title:#A78BFA;}@media(prefers-color-scheme:light){:root{--bg:#EAE4F5;--edge:#D6CBEA;--text:#1A1626;--muted:#6A6280;--title:#6B4EC8;}}.t{fill:var(--title);font-size:15px;font-weight:700}.k{fill:var(--muted);font-size:13px}.v{fill:var(--text);font-size:13px;font-weight:700}.l{fill:var(--text);font-size:12.5px}.row{opacity:0;animation:in .4s ease-out both}@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:translateX(0)}}@media(prefers-reduced-motion:reduce){.row{opacity:1;animation:none}}</style>
+<rect x="0.5" y="0.5" width="429" height="209" rx="10" fill="var(--bg)" stroke="var(--edge)"/>
+<text class="t" x="24" y="36">Most Used Languages</text>
+<clipPath id="b"><rect x="24" y="56" width="382" height="10" rx="5"/></clipPath>
+<g clip-path="url(#b)">
+<rect x="24.00" y="56" width="223.90" height="10" fill="#8B5CF6"/>
+<rect x="247.90" y="56" width="63.46" height="10" fill="#E0709B"/>
+<rect x="311.37" y="56" width="38.54" height="10" fill="#3FA7D6"/>
+<rect x="349.91" y="56" width="35.25" height="10" fill="#D9A441"/>
+<rect x="385.15" y="56" width="12.22" height="10" fill="#4FB286"/>
+<rect x="397.37" y="56" width="8.63" height="10" fill="#E07A4F"/>
+</g>
+<g class="row" style="animation-delay:0.00s"><circle cx="29" cy="98" r="5" fill="#8B5CF6"/><text class="l" x="42" y="102">TypeScript <tspan fill="var(--muted)">58.6%</tspan></text></g>
+<g class="row" style="animation-delay:0.07s"><circle cx="29" cy="130" r="5" fill="#E0709B"/><text class="l" x="42" y="134">Python <tspan fill="var(--muted)">16.6%</tspan></text></g>
+<g class="row" style="animation-delay:0.14s"><circle cx="29" cy="162" r="5" fill="#3FA7D6"/><text class="l" x="42" y="166">Java <tspan fill="var(--muted)">10.1%</tspan></text></g>
+<g class="row" style="animation-delay:0.21s"><circle cx="224" cy="98" r="5" fill="#D9A441"/><text class="l" x="237" y="102">Kotlin <tspan fill="var(--muted)">9.2%</tspan></text></g>
+<g class="row" style="animation-delay:0.28s"><circle cx="224" cy="130" r="5" fill="#4FB286"/><text class="l" x="237" y="134">JavaScript <tspan fill="var(--muted)">3.2%</tspan></text></g>
+<g class="row" style="animation-delay:0.35s"><circle cx="224" cy="162" r="5" fill="#E07A4F"/><text class="l" x="237" y="166">Dart <tspan fill="var(--muted)">2.3%</tspan></text></g>
+</svg>

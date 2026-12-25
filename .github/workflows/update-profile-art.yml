@@ -33,6 +33,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: python scripts/make_heatmap.py --login "${{ github.repository_owner }}"
 
+      - name: Render stats and languages cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/make_stats.py --login "${{ github.repository_owner }}"
+
       - name: Render info card
         run: python scripts/make_info_card.py
 

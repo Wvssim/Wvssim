@@ -2,6 +2,19 @@
 
 ### <code>wassim@casablanca:~$ whoami</code>
 
+Final-year Software Engineering student at EMSI in Casablanca, focused on
+**Full-Stack and Backend Development**. I design and build practical software,
+from web applications and business tools to event-driven systems.
+
+I'm also exploring **Data Analytics & Business Intelligence**, building on
+my SQL and data integration experience.
+
+**Seeking a 6-month PFE internship in 2027**, ideally with a potential
+full-time opportunity, in Software Engineering, Backend, or Full-Stack.
+Also open to technical BI and data automation opportunities.
+
+<br>
+
 <table>
 <tr>
 <td valign="middle"><img src="./assets/ascii-portrait.svg" width="300" alt="Coat of arms of Morocco, rendered in ASCII"></td>
@@ -15,22 +28,18 @@
 
 <img src="./assets/contrib-heatmap.svg" width="880" alt="Contribution graph, regenerated daily">
 
+<br><br>
+
+### <code>wassim@casablanca:~$ ./stats.sh</code>
+
+<img src="./assets/stats-card.svg" width="49%" alt="Stars, commits, pull requests, issues and repositories contributed to">
+<img src="./assets/langs-card.svg" width="49%" alt="Most used languages">
+
 </div>
 
 <br>
 
 ### <code>wassim@casablanca:~$ ls -lh ~/shipped</code>
-
-Final-year Software Engineering student at EMSI in Casablanca, focused on
-**Full-Stack and Backend Development**. I design and build practical software,
-from web applications and business tools to event-driven systems.
-
-I'm also **exploring Data Analytics & Business Intelligence**, building on
-my SQL and data integration experience.
-
-**Seeking a 6-month PFE internship in 2027**, ideally with a potential
-full-time opportunity, in Software Engineering, Backend, or Full-Stack.
-Also open to technical BI and data automation opportunities.
 
 Selected work:
 
@@ -55,25 +64,51 @@ Selected work:
 
 ### <code>wassim@casablanca:~$ cat stack.txt</code>
 
-<img src="https://img.shields.io/badge/TypeScript-0F0B18?style=flat-square&logo=typescript&logoColor=EDE9F7" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js-0F0B18?style=flat-square&logo=nextdotjs&logoColor=EDE9F7" alt="Next.js">
-<img src="https://img.shields.io/badge/React-0F0B18?style=flat-square&logo=react&logoColor=EDE9F7" alt="React">
-<img src="https://img.shields.io/badge/Angular-0F0B18?style=flat-square&logo=angular&logoColor=EDE9F7" alt="Angular">
-<img src="https://img.shields.io/badge/Rust-0F0B18?style=flat-square&logo=rust&logoColor=EDE9F7" alt="Rust">
-<img src="https://img.shields.io/badge/Tauri-0F0B18?style=flat-square&logo=tauri&logoColor=EDE9F7" alt="Tauri">
-<br>
-<img src="https://img.shields.io/badge/Java-0F0B18?style=flat-square&logo=openjdk&logoColor=EDE9F7" alt="Java">
-<img src="https://img.shields.io/badge/Spring-0F0B18?style=flat-square&logo=spring&logoColor=EDE9F7" alt="Spring">
-<img src="https://img.shields.io/badge/Python-0F0B18?style=flat-square&logo=python&logoColor=EDE9F7" alt="Python">
-<img src="https://img.shields.io/badge/Kafka-0F0B18?style=flat-square&logo=apachekafka&logoColor=EDE9F7" alt="Kafka">
-<img src="https://img.shields.io/badge/PostgreSQL-0F0B18?style=flat-square&logo=postgresql&logoColor=EDE9F7" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Docker-0F0B18?style=flat-square&logo=docker&logoColor=EDE9F7" alt="Docker">
+<kbd>
+  <kbd>Back-end</kbd>
+  <br><br>
+  <img src="./assets/icons/java.svg" width="30" height="30" alt="Java" title="Java">
+  <img src="./assets/icons/spring.svg" width="30" height="30" alt="Spring" title="Spring">
+  <img src="./assets/icons/python.svg" width="30" height="30" alt="Python" title="Python">
+  <img src="./assets/icons/fastapi.svg" width="30" height="30" alt="FastAPI" title="FastAPI">
+  <img src="./assets/icons/django.svg" width="30" height="30" alt="Django" title="Django">
+  <img src="./assets/icons/rust.svg" width="30" height="30" alt="Rust" title="Rust">
+  <img src="./assets/icons/apachekafka.svg" width="30" height="30" alt="Kafka" title="Kafka">
+</kbd>
+<kbd>
+  <kbd>Front-end &amp; Mobile</kbd>
+  <br><br>
+  <img src="./assets/icons/typescript.svg" width="30" height="30" alt="TypeScript" title="TypeScript">
+  <img src="./assets/icons/nextjs.svg" width="30" height="30" alt="Next.js" title="Next.js">
+  <img src="./assets/icons/react.svg" width="30" height="30" alt="React" title="React">
+  <img src="./assets/icons/angular.svg" width="30" height="30" alt="Angular" title="Angular">
+  <img src="./assets/icons/tauri.svg" width="30" height="30" alt="Tauri" title="Tauri">
+  <img src="./assets/icons/kotlin.svg" width="30" height="30" alt="Kotlin" title="Kotlin">
+</kbd>
+<br><br>
+<kbd>
+  <kbd>Data &amp; BI</kbd>
+  <br><br>
+  <img src="./assets/icons/postgresql.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL">
+  <img src="./assets/icons/mongodb.svg" width="30" height="30" alt="MongoDB" title="MongoDB">
+  <img src="./assets/icons/supabase.svg" width="30" height="30" alt="Supabase" title="Supabase">
+  <img src="./assets/icons/pandas.svg" width="30" height="30" alt="pandas" title="pandas">
+  <img src="./assets/icons/scikitlearn.svg" width="30" height="30" alt="scikit-learn" title="scikit-learn">
+  <img src="./assets/icons/apacheairflow.svg" width="30" height="30" alt="Airflow" title="Airflow">
+</kbd>
+<kbd>
+  <kbd>Containers &amp; DevOps</kbd>
+  <br><br>
+  <img src="./assets/icons/docker.svg" width="30" height="30" alt="Docker" title="Docker">
+  <img src="./assets/icons/git.svg" width="30" height="30" alt="Git" title="Git">
+  <img src="./assets/icons/githubactions.svg" width="30" height="30" alt="GitHub Actions" title="GitHub Actions">
+</kbd>
 
 <br><br>
 
 ### <code>wassim@casablanca:~$ ./links.sh</code>
 
-<a href="https://www.linkedin.com/in/wassim-lazim-124aa935b"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/wassim-lazim"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://swhnegoce.ma"><img src="https://img.shields.io/badge/swhnegoce.ma-A78BFA?style=for-the-badge&logo=nextdotjs&logoColor=0F0B18" alt="swhnegoce.ma"></a>
 <a href="mailto:wassim.lazim3@gmail.com"><img src="https://img.shields.io/badge/Email-0F0B18?style=for-the-badge&logo=maildotru&logoColor=EDE9F7" alt="Email"></a>
 
@@ -90,8 +125,10 @@ Regenerating the art
   assets/ascii-portrait.svg   python scripts/make_ascii.py photo.jpg
   assets/info-card.svg        python scripts/make_info_card.py
   assets/contrib-heatmap.svg  GITHUB_TOKEN=… python scripts/make_heatmap.py
+  assets/stats-card.svg       GITHUB_TOKEN=… python scripts/make_stats.py
+  assets/langs-card.svg       (same script)
 
-The heatmap and info card are rebuilt daily by
+The heatmap, stats and info card are rebuilt daily by
 .github/workflows/update-profile-art.yml — see SETUP.md for the one secret
 it needs. Palette lives in scripts/palette.py; change it there and every
 asset follows.
