@@ -38,9 +38,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: python scripts/make_stats.py --login "${{ github.repository_owner }}"
 
-      - name: Render info card
-        run: python scripts/make_info_card.py
-
       - name: Commit if changed
         run: |
           if [ -z "$(git status --porcelain assets/)" ]; then
